@@ -18,14 +18,14 @@ the commands are the following:
 
 In this command all the players will send their name to the service and join the game.
 
-Example:
+### Example
 The client sends his name with AmongUs>player!>Osman and the service receives it.
 
 2. AmongUs>vote?>
 
 In this command all the players will send their vote to the service and kick someone out.
 
-Example:
+### Example
 
 The client sends his vote with AmongUs>player!>2 and the service receives it.
 
