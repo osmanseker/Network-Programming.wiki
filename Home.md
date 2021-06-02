@@ -15,6 +15,16 @@ The win conditions are the following:
 ![](https://github.com/osmanseker/Network-Programming/blob/main/MP%20schema.png)
 
 The message pattern works with a subscribe and publish pattern. The commands go from the service through a broker to the clients. 
+you connect with the broker ,aka benternet, using following commands:
+
+void *context = zmq_ctx_new();
+void *publisher = zmq_socket(context, ZMQ_PUSH);
+void *subscriber = zmq_socket (context, ZMQ_SUB);
+
+int rp = zmq_connect(publisher, "tcp://benternet.pxl-ea-ict.be:24041"); 
+int rs = zmq_connect( subscriber, "tcp://benternet.pxl-ea-ict.be:24042" );
+
+#### Filters/commands for communication
 The commands are the following:
 1. AmongUs>join?>
 
