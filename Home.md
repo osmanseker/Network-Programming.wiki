@@ -12,7 +12,7 @@ The win conditions are the following:
 
 ## Message Pattern
 
-![](https://github.com/osmanseker/Network-Programming/blob/main/subpub.jpg)
+![](https://github.com/osmanseker/Network-Programming/blob/main/MP%20schema.png)
 
 The message pattern works with a subscribe and publish pattern. The commands go from the service through a broker to the clients. 
 The commands are the following:
