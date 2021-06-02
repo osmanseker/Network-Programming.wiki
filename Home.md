@@ -31,3 +31,6 @@ In this command all the players will send their vote to the service and kick som
 
 The client sends his vote with AmongUs>player!>2 and the service receives it.
 
+3. AmongUs>again?>
+
+In this command the service askes the player if he wants to play again and the client is subscribed to it.
