@@ -12,8 +12,10 @@ The win conditions are the following:
 
 ## Message Pattern
 
-The message pattern works with a subscribe and publish pattern. The commands go from the service through a broker to the clients
-the commands are the following:
+![](https://github.com/osmanseker/Network-Programming/blob/main/subpub.jpg)
+
+The message pattern works with a subscribe and publish pattern. The commands go from the service through a broker to the clients. 
+The commands are the following:
 1. AmongUs>join?>
 
 In this command all the players will send their name to the service and join the game.
